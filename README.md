@@ -32,8 +32,8 @@ Una aplicación móvil moderna y elegante para gestionar personas, construida co
 
 ### 1. Clonar el Repositorio
 ```bash
-git clone <url-del-repositorio>
-cd mi_primera_app
+git clone https://github.com/AngelMamani/crud-movil.git
+cd crud-movil
 ```
 
 ### 2. Instalar Dependencias
